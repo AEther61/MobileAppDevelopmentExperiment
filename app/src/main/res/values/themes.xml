@@ -22,4 +22,17 @@
         <item name="android:colorPrimary">@color/exp_teal</item>
         <item name="android:colorPrimaryDark">@color/exp_teal_dark</item>
     </style>
+
+    <!-- 实验三 · XML 菜单：深色 ActionBar（菜单项进溢出菜单） -->
+    <style name="Theme.Experiment1.ActionBar" parent="android:Theme.Material.Light.DarkActionBar">
+        <item name="android:colorPrimary">@color/ll_action_bar</item>
+        <item name="android:colorPrimaryDark">@color/black</item>
+    </style>
+
+    <!-- 实验三 · ActionMode：上下文操作栏使用深青色 -->
+    <style name="Theme.Experiment1.ActionMode" parent="android:Theme.Material.Light.DarkActionBar">
+        <item name="android:colorPrimary">@color/action_mode_bar</item>
+        <item name="android:colorPrimaryDark">@color/action_mode_bar</item>
+        <item name="android:actionModeBackground">@color/action_mode_bar</item>
+    </style>
 </resources>

@@ -36,4 +36,10 @@
     <color name="tab_bar_bg">#FFFAFAFA</color>
     <color name="tab_text">#FF666666</color>
     <color name="tab_divider">#FFDDDDDD</color>
+
+    <!-- 实验三：界面组件 -->
+    <color name="animal_selected">#FF8B0000</color>
+    <color name="animal_pressed">#FFB22222</color>
+    <color name="dialog_header">#FFFFBB33</color>
+    <color name="action_mode_bar">#FF00695C</color>
 </resources>

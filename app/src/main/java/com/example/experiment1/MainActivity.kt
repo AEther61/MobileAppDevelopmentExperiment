@@ -52,26 +52,67 @@ private data class Experiment(
     val activityClass: Class<*>,
 )
 
-private val experiments = listOf(
-    Experiment(
-        R.string.exp_linear_title,
-        R.string.exp_linear_desc,
-        LinearLayoutActivity::class.java,
+/** 把实验按「实验二 / 实验三」分组显示。 */
+private data class ExperimentSection(
+    @param:StringRes val titleRes: Int,
+    val experiments: List<Experiment>,
+)
+
+private val sections = listOf(
+    ExperimentSection(
+        R.string.section_exp2,
+        listOf(
+            Experiment(
+                R.string.exp_linear_title,
+                R.string.exp_linear_desc,
+                LinearLayoutActivity::class.java,
+            ),
+            Experiment(
+                R.string.exp_table_title,
+                R.string.exp_table_desc,
+                TableLayoutActivity::class.java,
+            ),
+            Experiment(
+                R.string.exp_constraint1_title,
+                R.string.exp_constraint1_desc,
+                ConstraintCalculatorActivity::class.java,
+            ),
+            Experiment(
+                R.string.exp_constraint2_title,
+                R.string.exp_constraint2_desc,
+                SpaceTravelActivity::class.java,
+            ),
+        ),
     ),
-    Experiment(
-        R.string.exp_table_title,
-        R.string.exp_table_desc,
-        TableLayoutActivity::class.java,
-    ),
-    Experiment(
-        R.string.exp_constraint1_title,
-        R.string.exp_constraint1_desc,
-        ConstraintCalculatorActivity::class.java,
-    ),
-    Experiment(
-        R.string.exp_constraint2_title,
-        R.string.exp_constraint2_desc,
-        SpaceTravelActivity::class.java,
+    ExperimentSection(
+        R.string.section_exp3,
+        listOf(
+            Experiment(
+                R.string.exp3_listview_title,
+                R.string.exp3_listview_desc,
+                ListViewActivity::class.java,
+            ),
+            Experiment(
+                R.string.exp3_dialog_title,
+                R.string.exp3_dialog_desc,
+                CustomDialogActivity::class.java,
+            ),
+            Experiment(
+                R.string.exp3_menu_title,
+                R.string.exp3_menu_desc,
+                MenuActivity::class.java,
+            ),
+            Experiment(
+                R.string.exp3_actionmode_title,
+                R.string.exp3_actionmode_desc,
+                ActionModeActivity::class.java,
+            ),
+            Experiment(
+                R.string.exp3_recycler_title,
+                R.string.exp3_recycler_desc,
+                RecyclerViewActivity::class.java,
+            ),
+        ),
     ),
 )
 
@@ -97,27 +138,37 @@ fun ExperimentMenu(modifier: Modifier = Modifier) {
         )
         Spacer(Modifier.height(20.dp))
 
-        experiments.forEach { experiment ->
-            Card(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(vertical = 6.dp)
-                    .clickable {
-                        context.startActivity(Intent(context, experiment.activityClass))
-                    },
-            ) {
-                Column(modifier = Modifier.padding(16.dp)) {
-                    Text(
-                        text = stringResource(experiment.titleRes),
-                        style = MaterialTheme.typography.titleMedium,
-                        fontWeight = FontWeight.SemiBold,
-                    )
-                    Spacer(Modifier.height(4.dp))
-                    Text(
-                        text = stringResource(experiment.descRes),
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
+        sections.forEach { section ->
+            Text(
+                text = stringResource(section.titleRes),
+                style = MaterialTheme.typography.titleSmall,
+                fontWeight = FontWeight.SemiBold,
+                color = MaterialTheme.colorScheme.primary,
+                modifier = Modifier.padding(top = 16.dp, bottom = 4.dp),
+            )
+
+            section.experiments.forEach { experiment ->
+                Card(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(vertical = 6.dp)
+                        .clickable {
+                            context.startActivity(Intent(context, experiment.activityClass))
+                        },
+                ) {
+                    Column(modifier = Modifier.padding(16.dp)) {
+                        Text(
+                            text = stringResource(experiment.titleRes),
+                            style = MaterialTheme.typography.titleMedium,
+                            fontWeight = FontWeight.SemiBold,
+                        )
+                        Spacer(Modifier.height(4.dp))
+                        Text(
+                            text = stringResource(experiment.descRes),
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
                 }
             }
         }

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  列表项背景状态：选中（activated）时整行变深红，按下时稍亮的红。
+  AbsListView 在 choiceMode 非 none 时会把选中项的 activated 置为 true。
+-->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/animal_selected" android:state_activated="true" />
+    <item android:drawable="@color/animal_pressed" android:state_pressed="true" />
+    <item android:drawable="@android:color/transparent" />
+</selector>

@@ -3,7 +3,7 @@
 
     <!-- 首页菜单 -->
     <string name="home_title">Android 界面布局实验</string>
-    <string name="home_subtitle">实验二 · 共 4 个界面</string>
+    <string name="home_subtitle">实验二 + 实验三 · 共 9 个界面</string>
     <string name="exp_linear_title">线性布局 LinearLayout</string>
     <string name="exp_linear_desc">嵌套 LinearLayout + layout_weight 实现 4×4 按钮网格</string>
     <string name="exp_table_title">表格布局 TableLayout</string>
@@ -46,4 +46,52 @@
     <!-- 计算器界面 -->
     <string name="calc_input_label">Input</string>
     <string name="calc_initial_value">0.0</string>
+
+    <!-- 实验三：首页分组 -->
+    <string name="section_exp2">实验二 · Android 界面布局</string>
+    <string name="section_exp3">实验三 · Android 界面组件</string>
+
+    <string name="exp3_listview_title">1. ListView 的用法</string>
+    <string name="exp3_listview_desc">SimpleAdapter + 列表项图文布局，点击弹 Toast 并发送通知</string>
+    <string name="exp3_dialog_title">2. 自定义布局 AlertDialog</string>
+    <string name="exp3_dialog_desc">AlertDialog.Builder.setView() 加载自定义登录布局</string>
+    <string name="exp3_menu_title">3. 使用 XML 定义菜单</string>
+    <string name="exp3_menu_desc">字体大小 / 普通菜单项 / 字体颜色</string>
+    <string name="exp3_actionmode_title">4. ActionMode 上下文菜单</string>
+    <string name="exp3_actionmode_desc">长按列表项进入上下文操作模式，可多选删除</string>
+    <string name="exp3_recycler_title">5. RecyclerView 列表</string>
+    <string name="exp3_recycler_desc">Adapter + ViewHolder，点击名称即时追加记录</string>
+
+    <!-- 各界面 ActionBar 标题 -->
+    <string name="title_menu_test">MenuTest</string>
+    <string name="title_action_mode">ActionMode</string>
+
+    <!-- ListView 界面 -->
+    <string name="notification_channel_name">列表项点击</string>
+    <string name="notification_channel_desc">点击动物列表项时发送的通知</string>
+    <string name="notification_text">你点击了 %1$s</string>
+
+    <!-- 自定义对话框 -->
+    <string name="dialog_header_text">ANDROID APP</string>
+    <string name="dialog_username_hint">Username</string>
+    <string name="dialog_password_hint">Password</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_sign_in">Sign in</string>
+    <string name="dialog_show">打开登录对话框</string>
+
+    <!-- XML 菜单 -->
+    <string name="menu_font_size">字体大小</string>
+    <string name="menu_font_small">小</string>
+    <string name="menu_font_medium">中</string>
+    <string name="menu_font_large">大</string>
+    <string name="menu_normal_item">普通菜单项</string>
+    <string name="menu_font_color">字体颜色</string>
+    <string name="menu_color_red">红色</string>
+    <string name="menu_color_black">黑色</string>
+    <string name="menu_test_text">用于测试的内容</string>
+    <string name="menu_normal_toast">点击了普通菜单项</string>
+
+    <!-- ActionMode -->
+    <string name="action_mode_delete">删除</string>
+    <string name="action_mode_selected">%1$d selected</string>
 </resources>
