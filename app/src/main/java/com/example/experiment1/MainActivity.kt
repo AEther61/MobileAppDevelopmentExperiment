@@ -29,7 +29,7 @@ import androidx.compose.ui.unit.dp
 import com.example.experiment1.ui.theme.Experiment1Theme
 
 /**
- * 实验二首页：列出 4 个布局实验，点进去分别打开对应的 Activity。
+ * 首页：按实验分组列出所有实验界面，点击卡片打开对应的 Activity。
  */
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -52,7 +52,7 @@ private data class Experiment(
     val activityClass: Class<*>,
 )
 
-/** 把实验按「实验二 / 实验三」分组显示。 */
+/** 把实验按「实验二 / 实验三 / 实验四」分组显示。 */
 private data class ExperimentSection(
     @param:StringRes val titleRes: Int,
     val experiments: List<Experiment>,
@@ -111,6 +111,21 @@ private val sections = listOf(
                 R.string.exp3_recycler_title,
                 R.string.exp3_recycler_desc,
                 RecyclerViewActivity::class.java,
+            ),
+        ),
+    ),
+    ExperimentSection(
+        R.string.section_exp4,
+        listOf(
+            Experiment(
+                R.string.exp4_photo_title,
+                R.string.exp4_photo_desc,
+                PhotoPickerActivity::class.java,
+            ),
+            Experiment(
+                R.string.exp4_toolbox_title,
+                R.string.exp4_toolbox_desc,
+                IntentToolboxActivity::class.java,
             ),
         ),
     ),

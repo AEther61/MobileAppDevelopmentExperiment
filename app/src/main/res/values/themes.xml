@@ -35,4 +35,11 @@
         <item name="android:colorPrimaryDark">@color/action_mode_bar</item>
         <item name="android:actionModeBackground">@color/action_mode_bar</item>
     </style>
+
+    <!-- 实验四 · Android Intent：青绿色 ActionBar，标题分别为「图片选择」「Intent 工具箱」 -->
+    <style name="Theme.Experiment1.Exp4" parent="android:Theme.Material.Light.DarkActionBar">
+        <item name="android:colorPrimary">@color/exp_teal</item>
+        <item name="android:colorPrimaryDark">@color/exp_teal_dark</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
 </resources>

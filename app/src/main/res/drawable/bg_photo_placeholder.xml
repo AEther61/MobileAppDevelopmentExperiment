@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 实验四 · 图片预览的灰色圆角占位背景 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/exp4_placeholder_bg" />
+    <corners android:radius="16dp" />
+</shape>

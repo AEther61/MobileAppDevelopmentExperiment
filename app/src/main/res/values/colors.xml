@@ -42,4 +42,8 @@
     <color name="animal_pressed">#FFB22222</color>
     <color name="dialog_header">#FFFFBB33</color>
     <color name="action_mode_bar">#FF00695C</color>
+
+    <!-- 实验四：Android Intent（青绿色复用 exp_teal / exp_teal_dark） -->
+    <color name="exp4_placeholder_bg">#FFE8E8E8</color>
+    <color name="exp4_placeholder_text">#FF757575</color>
 </resources>

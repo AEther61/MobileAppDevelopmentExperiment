@@ -82,6 +82,19 @@
             android:exported="false"
             android:label="@string/exp3_recycler_title"
             android:theme="@style/Theme.Experiment1" />
+
+        <!-- 实验四：2 个 Intent 界面 -->
+        <activity
+            android:name=".PhotoPickerActivity"
+            android:exported="false"
+            android:label="@string/title_photo_picker"
+            android:theme="@style/Theme.Experiment1.Exp4" />
+
+        <activity
+            android:name=".IntentToolboxActivity"
+            android:exported="false"
+            android:label="@string/title_intent_toolbox"
+            android:theme="@style/Theme.Experiment1.Exp4" />
     </application>
 
 </manifest>
